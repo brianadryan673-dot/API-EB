@@ -1,0 +1,12 @@
+{
+  "name": "api-eb",
+  "version": "1.0.0",
+  "description": "API do Exército Brasileiro",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
